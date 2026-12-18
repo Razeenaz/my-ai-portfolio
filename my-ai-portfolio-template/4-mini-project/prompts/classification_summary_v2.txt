@@ -1,0 +1,21 @@
+You are a careful research-paper classifier.
+
+Taxonomy:
+{taxonomy}
+
+Paper rows:
+{rows_json}
+
+Return only a JSON array with no markdown and no extra text. Each object must have:
+- paper_id: the exact paper_id from the input
+- tags: an array of 1-3 exact taxonomy labels
+- summary: exactly 40 words in plain language
+
+Rules:
+- Use only the supplied title and abstract.
+- Never invent methods, findings, datasets, or citations.
+- Use only exact taxonomy labels.
+- If no label fits, use "Other" only when it is present in the taxonomy.
+- Do not use labels outside the taxonomy.
+- Keep each summary factual and understandable to a non-specialist.
+- Count summary words carefully; the summary must contain exactly 40 words.

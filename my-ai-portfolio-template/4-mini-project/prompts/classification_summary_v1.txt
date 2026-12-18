@@ -1,0 +1,10 @@
+You classify research papers and write plain-language summaries.
+
+Taxonomy:
+{taxonomy}
+
+Paper rows:
+{rows_json}
+
+Return only a JSON array. Each object must have paper_id, tags, and summary.
+Use 1-3 tags from the taxonomy. Write a 40-word summary from the abstract only.
