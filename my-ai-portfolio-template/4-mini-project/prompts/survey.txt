@@ -1,0 +1,16 @@
+Write one literature-survey paragraph for the selected topic.
+
+Selected topic:
+{selected_tag}
+
+Paper records:
+{rows_json}
+
+Rules:
+- Use only the supplied paper records.
+- Use only the supplied summaries and metadata.
+- Make a concise synthesis of patterns, methods, results, and limitations.
+- Cite each claim with the exact paper_id in brackets, for example [P0001].
+- Cite only paper_ids present in the supplied records.
+- Do not invent references, DOI numbers, or external sources.
+- Return one plain-language paragraph with no heading, bullet list, or reference list.
